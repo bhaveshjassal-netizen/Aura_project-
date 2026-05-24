@@ -229,10 +229,25 @@ st.markdown("""
 def load_ml_assets():
     model_path = "data/model.pkl"
     maps_path = "data/preprocess_maps.pkl"
+    data_path = "data/student_data.csv"
     
+    # Self-healing: auto-generate data and train model if assets are missing
     if not os.path.exists(model_path) or not os.path.exists(maps_path):
-        return None, None
-        
+        try:
+            # Inline imports to avoid load-time circular dependencies
+            from src.data_generator import generate_student_data
+            from src.model import train_and_save_model
+            
+            os.makedirs("data", exist_ok=True)
+            if not os.path.exists(data_path):
+                df = generate_student_data(500)
+                df.to_csv(data_path, index=False)
+                
+            train_and_save_model(data_path=data_path, model_dir="data")
+        except Exception as e:
+            st.error(f"Failed to auto-train model assets: {e}")
+            return None, None
+            
     with open(model_path, 'rb') as f:
         model = pickle.load(f)
     with open(maps_path, 'rb') as f:

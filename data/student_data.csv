@@ -1,0 +1,501 @@
+10th_Percentage,12th_Stream,12th_Math_Marks,12th_Biology_Marks,12th_Accountancy_Marks,Technical_Skills,Core_Interests,Recommended_Career
+95.43,PCB,0,85,0,"Patient Care, Medical Research, Surgical Knots","Medicine, Helping People, Statistics, Human Anatomy",Doctor (MBBS)
+94.89,Arts,0,0,0,"Empathy, Behavioral Analysis, Active Listening","Psychology, Human Behavior, Counseling",Psychologist
+87.54,Commerce,36,0,21,"Public Speaking, Decision Making","History, Governance, Current Affairs, Mathematics",Civil Service (IAS/IPS)
+80.02,PCM,97,0,0,"R Programming, Data Visualization, SQL","Problem Solving, Statistics, Counseling",Data Scientist
+94.73,PCM,82,0,0,"Analytical Thinking, Public Speaking, Machine Learning, Decision Making","Corporate Law, Public Policy, Civics",Civil Service (IAS/IPS)
+79.99,PCB,0,78,0,"Analytical Thinking, Empathy, Decision Making","Public Policy, Social Service, Current Affairs, Human Anatomy",Civil Service (IAS/IPS)
+80.51,Arts,0,0,0,"UI/UX Design, Figma, Photoshop","Creativity, Arts, Visual Communication, Business",Graphic/UI-UX Designer
+88.62,Arts,0,0,0,"Analytical Thinking, Decision Making","Problem Solving, Social Service, Governance, Current Affairs",Civil Service (IAS/IPS)
+94.43,PCB,0,97,0,"Microbiology, Lab Techniques","Scientific Research, Biotechnology, Genetics",Biotechnologist
+69.61,PCM,95,0,0,"C++, Database Management (SQL), Java","Gadgets, Software Development",Software Engineer
+80.83,PCM,82,0,0,"Leadership, Presentation, Strategic Planning","Startups, Management, Business",Business Administrator (MBA)
+79.0,Arts,0,0,0,"Analytical Thinking, Public Speaking, Decision Making","Public Policy, History, Current Affairs, Counseling",Civil Service (IAS/IPS)
+94.08,Commerce,1,0,6,"Legal Drafting, Debating, Negotiation","Debating, Politics",Lawyer
+76.03,Commerce,7,0,58,"Public Speaking, Report Writing, Decision Making","Social Service, History, Governance",Civil Service (IAS/IPS)
+87.75,PCB,0,99,0,"Medical Research, Clinical Diagnostics","Medicine, Human Anatomy",Doctor (MBBS)
+74.9,PCB,0,82,0,"Lab Techniques, Bioinformatics, PCR","Lab Experiments, Genetics",Biotechnologist
+92.04,PCM,92,0,0,"Machine Learning, Statistics, Marketing","Data Analysis, Mathematics, Technology",Data Scientist
+98.24,PCM,78,0,0,"Web Development, C++, Database Management (SQL)","Problem Solving, Gadgets, Technology",Software Engineer
+85.56,Commerce,0,0,29,"Legal Drafting, Debating, Critical Thinking","Startups, Constitution, Politics, Law",Lawyer
+86.56,PCB,0,85,0,"Behavioral Analysis, Microbiology, PCR","Microbiology, Biology, Human Anatomy, Genetics",Civil Service (IAS/IPS)
+81.81,PCM,75,0,0,"Python, Database Management (SQL)","Arts, Coding, Software Development, Technology",Software Engineer
+74.4,PCB,0,82,0,"Patient Care, Analytical Thinking, Medical Research, First Aid","Healthcare, Helping People, Human Anatomy",Doctor (MBBS)
+66.83,PCM,89,0,0,"Algorithms, Web Development, Database Management (SQL), Decision Making","Coding, Technology",Software Engineer
+82.14,Commerce,20,0,79,"Negotiation, Public Speaking","Governance, Constitution, Justice, Public Speaking",Lawyer
+55.61,Arts,0,0,0,"Algorithms, Negotiation, Critical Thinking, Public Speaking","Constitution, Politics, Law",Lawyer
+77.95,PCB,0,95,0,"First Aid, Clinical Diagnostics, Presentation","AI, Diseases, Human Anatomy",Doctor (MBBS)
+78.69,PCM,48,0,0,"Figma, Sketching, Photoshop, Lab Techniques","Creativity, Microbiology, Photography",Graphic/UI-UX Designer
+72.48,PCB,0,83,0,"Patient Care, First Aid, Clinical Diagnostics","Biology, Healthcare",Doctor (MBBS)
+94.12,PCB,0,96,0,"First Aid, Clinical Diagnostics, Marketing","Medicine, Photography, Human Anatomy",Doctor (MBBS)
+95.38,PCB,0,18,0,"Analytical Thinking, Report Writing","Public Policy, Social Service, Diseases, Civics",Civil Service (IAS/IPS)
+77.43,PCM,83,0,0,"R Programming, Python, Data Visualization, Clinical Diagnostics","Justice, Statistics, Mathematics",Data Scientist
+69.66,Commerce,0,0,46,"Legal Drafting, Negotiation, Project Management, Public Speaking","Debating, Public Speaking",Lawyer
+73.2,PCM,75,0,0,"Python, Database Management (SQL), Strategic Planning","Gadgets, Coding, Technology",Software Engineer
+79.7,Arts,0,0,0,"Communication, Behavioral Analysis, Empathy","Psychology, Human Behavior, Philosophy",Psychologist
+73.2,Commerce,0,0,86,"Tax Auditing, Financial Modeling","Corporate Law, Stock Market, Taxation",Chartered Accountant (CA)
+87.95,Arts,0,0,0,"Communication, Behavioral Analysis, Active Listening","Mental Health, Human Behavior",Psychologist
+64.38,PCM,59,0,0,"Project Management, Presentation","Entrepreneurship, Social Work, Business",Business Administrator (MBA)
+78.93,PCM,80,0,0,"Medical Research, Python, Algorithms","Gaming, Gadgets",Software Engineer
+60.54,Commerce,50,0,5,"Bioinformatics, Project Management, Marketing, Strategic Planning","Social Service, Management, Marketing, Business",Business Administrator (MBA)
+59.08,Arts,0,0,0,"Communication, Empathy, R Programming, Active Listening","Psychology, Social Work, Philosophy",Psychologist
+93.47,Arts,0,0,0,"Analytical Thinking, Report Writing, Public Speaking","Constitution, Social Service, History, Civics",Graphic/UI-UX Designer
+56.99,Arts,0,0,0,"Empathy, Active Listening, Photoshop","Social Service, Mental Health, Psychology",Graphic/UI-UX Designer
+81.74,PCM,83,0,0,"Python, Data Visualization, SQL, PCR","Data Analysis, AI, Genetics, Technology",Data Scientist
+92.24,PCM,91,0,0,"Python, Machine Learning, Marketing","Data Analysis, Diseases, Mathematics",Data Scientist
+80.4,Arts,0,0,0,"Communication, Behavioral Analysis, Conflict Resolution","Psychology, Human Behavior, Genetics, Counseling",Psychologist
+96.03,PCM,78,0,0,"Wireframing, Photoshop, Bioinformatics","Design, Visual Communication, Photography",Software Engineer
+86.61,PCM,98,0,0,"Algorithms, Database Management (SQL), Java","Gaming, Gadgets",Civil Service (IAS/IPS)
+95.29,PCB,0,82,0,"Patient Care, First Aid, Clinical Diagnostics, GST Compliance","Technology, Helping People, Human Anatomy",Doctor (MBBS)
+93.64,PCM,83,0,0,"Python, Machine Learning, SQL, Figma","Photography, Problem Solving, AI, Technology",Data Scientist
+68.27,Commerce,0,0,84,"Excel, Patient Care, Tally","Corporate Law, Finance, Business, Taxation",Chartered Accountant (CA)
+86.78,Commerce,59,0,89,"Excel, First Aid, Tax Auditing, Financial Modeling","Design, Finance, Stock Market, Taxation",Chartered Accountant (CA)
+71.3,Commerce,0,0,93,"Tally, GST Compliance","Auditing, Accounting, Stock Market, Healthcare",Chartered Accountant (CA)
+72.79,PCB,0,92,0,"Patient Care, Medical Research, First Aid, Photoshop","Helping People, Diseases, Genetics",Doctor (MBBS)
+91.78,PCM,87,0,0,"Algorithms, Database Management (SQL), Java","Gaming, Problem Solving, Coding",Software Engineer
+73.2,Arts,0,0,0,"Empathy, Behavioral Analysis, Active Listening","Mental Health, Human Behavior, Scientific Research",Psychologist
+87.56,PCM,86,0,0,"Python, Statistics","Mathematics, Technology",Data Scientist
+78.53,PCB,0,70,0,"Illustrator, Microbiology, Bioinformatics, PCR","Biology, Business, Lab Experiments, Biotechnology",Biotechnologist
+98.23,PCB,0,95,0,"Microbiology, Gene Sequencing, Clinical Diagnostics, Bioinformatics","Microbiology, Genetics",Biotechnologist
+77.13,PCM,13,0,0,"Analytical Thinking, Decision Making, Database Management (SQL), Public Speaking","History, Current Affairs",Civil Service (IAS/IPS)
+71.81,PCB,0,73,0,"Communication, Microbiology, PCR","Biology, Lab Experiments, Scientific Research",Biotechnologist
+86.77,Arts,0,0,0,"Analytical Thinking, Decision Making, Public Speaking","Public Policy, Civics, Constitution",Civil Service (IAS/IPS)
+87.77,Commerce,0,0,95,"Tax Auditing, Tally","Corporate Law, Accounting, Taxation",Chartered Accountant (CA)
+89.15,Arts,0,0,0,"Communication, Behavioral Analysis, Empathy","Human Behavior, Current Affairs, Social Work",Psychologist
+76.93,Arts,0,0,0,"Active Listening, Conflict Resolution","Mental Health, Counseling",Psychologist
+85.41,PCM,78,0,0,"Leadership, Presentation, Project Management","Startups, Entrepreneurship, Management",Business Administrator (MBA)
+76.13,Commerce,0,0,53,"Debating, Marketing, Strategic Planning","Startups, Entrepreneurship, Marketing",Business Administrator (MBA)
+73.2,PCB,0,94,0,"Active Listening, First Aid, Clinical Diagnostics, Surgical Knots","Medicine, Helping People",Doctor (MBBS)
+91.02,Arts,0,0,0,"Negotiation, Critical Thinking, Public Speaking","Constitution, AI, Justice, Public Speaking",Lawyer
+73.63,PCB,0,73,0,"Microbiology, Tally, Lab Techniques, PCR","Microbiology, Diseases, Biotechnology",Biotechnologist
+78.01,PCB,0,81,0,"First Aid, Clinical Diagnostics, Tax Auditing","Auditing, Helping People, Healthcare",Doctor (MBBS)
+90.62,Commerce,0,0,81,"Tax Auditing, Tally","Auditing, Medicine, Finance",Chartered Accountant (CA)
+96.83,PCB,0,89,0,"Algorithms, First Aid, Surgical Knots","Biology, Helping People",Biotechnologist
+77.25,Arts,0,0,0,"Analytical Thinking, Wireframing, Illustrator","Scientific Research, Design, Photography",Graphic/UI-UX Designer
+89.85,PCM,87,0,0,"Leadership, C++, Web Development","Problem Solving, Gadgets",Software Engineer
+69.94,Arts,0,0,0,"Wireframing, Photoshop","Arts, Governance, Photography",Graphic/UI-UX Designer
+92.44,Arts,0,0,0,"Leadership, Report Writing, Bookkeeping, Public Speaking","Civics, Current Affairs",Civil Service (IAS/IPS)
+81.23,PCB,0,92,0,"Lab Techniques, Marketing, PCR","Biology, Lab Experiments, Politics",Biotechnologist
+87.31,Commerce,38,0,56,"Leadership, Presentation","Startups, Entrepreneurship, Corporate Finance",Business Administrator (MBA)
+72.61,PCM,89,0,0,"R Programming, Machine Learning","Problem Solving, AI, Mathematics",Data Scientist
+86.55,PCM,88,0,0,"R Programming, Python, SQL, Behavioral Analysis","Problem Solving, Statistics",Data Scientist
+86.24,Commerce,17,0,52,"Leadership, Gene Sequencing, Report Writing, Public Speaking","Governance, Current Affairs",Civil Service (IAS/IPS)
+98.18,Commerce,0,0,97,"Tax Auditing, GST Compliance","Management, Accounting, Taxation",Chartered Accountant (CA)
+58.16,PCM,40,0,0,"Microbiology, Figma, Wireframing, Photoshop","Auditing, Arts, Illustration",Graphic/UI-UX Designer
+93.68,Commerce,39,0,88,"Bookkeeping, Tax Auditing, GST Compliance","Corporate Law, Healthcare, Accounting, Finance",Chartered Accountant (CA)
+76.39,PCB,0,99,0,"Patient Care, Medical Research, Bioinformatics","Debating, Biology, Diseases",Doctor (MBBS)
+84.14,PCM,77,0,0,"Python, Database Management (SQL)","Gaming, Software Development, Public Speaking",Software Engineer
+79.55,PCM,84,0,0,"Conflict Resolution, Algorithms, Web Development, Java","Gaming, Problem Solving, Software Development",Software Engineer
+91.17,Arts,0,0,0,"Analytical Thinking, Public Speaking, Database Management (SQL), Decision Making","Public Policy, History, Governance",Civil Service (IAS/IPS)
+64.96,Commerce,71,0,84,"Excel, Photoshop, Tax Auditing","Corporate Law, Biotechnology, Stock Market, Finance",Chartered Accountant (CA)
+70.79,PCB,0,87,0,"Decision Making, Lab Techniques, Bioinformatics, PCR","Philosophy, Biology, Biotechnology, Scientific Research",Biotechnologist
+91.96,PCB,0,99,0,"Patient Care, First Aid","Healthcare, Mental Health, Human Anatomy",Doctor (MBBS)
+62.57,Commerce,61,0,82,"Excel, GST Compliance, Financial Modeling","Auditing, Accounting, Social Work",Chartered Accountant (CA)
+76.71,Commerce,71,0,99,"Gene Sequencing, Bookkeeping, Financial Modeling","Auditing, Stock Market, Finance",Chartered Accountant (CA)
+96.78,Commerce,0,0,44,"Leadership, Presentation, Decision Making","Public Policy, Civics, Marketing",Civil Service (IAS/IPS)
+96.02,PCB,0,88,0,"Clinical Diagnostics, Surgical Knots","Healthcare, Design, Diseases, Human Anatomy",Doctor (MBBS)
+57.42,Arts,0,0,0,"Leadership, Figma, Photoshop","Arts, Design, Visual Communication",Graphic/UI-UX Designer
+73.13,Commerce,0,0,51,"Figma, Critical Thinking, Public Speaking","Constitution, Politics, Justice",Lawyer
+93.75,PCM,89,0,0,"R Programming, Python, Machine Learning","Problem Solving, AI, Biotechnology",Data Scientist
+87.93,PCB,0,85,0,"Sketching, Gene Sequencing, Lab Techniques, PCR","Microbiology, Biotechnology, Finance",Biotechnologist
+80.2,PCM,94,0,0,"R Programming, Python","Data Analysis, Statistics, AI",Data Scientist
+95.73,PCM,2,0,0,"Project Management, Bioinformatics, Presentation, Marketing","Medicine, Management, Corporate Finance",Business Administrator (MBA)
+59.65,Arts,0,0,0,"Communication, Active Listening, Conflict Resolution","Psychology, Human Behavior, Philosophy",Psychologist
+81.04,PCM,7,0,0,"Marketing, Strategic Planning","Marketing, Business",Business Administrator (MBA)
+85.49,Commerce,85,0,86,"Excel, Bookkeeping","Accounting, Stock Market, Finance",Chartered Accountant (CA)
+74.03,Commerce,0,0,85,"Gene Sequencing, Financial Modeling, Tally","Auditing, Stock Market",Chartered Accountant (CA)
+72.89,Commerce,14,0,37,"Legal Drafting, Critical Thinking, Public Speaking","Mental Health, Debating, Constitution, Public Speaking",Lawyer
+87.77,PCB,0,86,0,"Figma, First Aid, Clinical Diagnostics","Healthcare, Social Service, Human Anatomy",Doctor (MBBS)
+72.37,Commerce,0,0,3,"First Aid, Marketing, Strategic Planning","Management, Business",Business Administrator (MBA)
+70.94,PCB,0,92,0,"Machine Learning, Medical Research, Clinical Diagnostics","Arts, Biology, Healthcare",Doctor (MBBS)
+79.3,Commerce,0,0,92,"Excel, Bookkeeping, Strategic Planning","Auditing, Human Behavior, Taxation",Chartered Accountant (CA)
+67.98,Arts,0,0,0,"Photoshop, Sketching, Critical Thinking, Figma","Design, Microbiology, Visual Communication",Graphic/UI-UX Designer
+87.37,Arts,0,0,0,"Communication, Empathy, Behavioral Analysis","Biotechnology, Human Behavior, Social Work, Counseling",Psychologist
+94.72,PCM,92,0,0,"R Programming, SQL","Problem Solving, Statistics",Data Scientist
+77.54,PCM,97,0,0,"R Programming, Python, Data Visualization","Data Analysis, Arts, Technology",Data Scientist
+89.72,PCB,0,91,0,"Leadership, Public Speaking, Decision Making","History, Civics",Civil Service (IAS/IPS)
+93.9,PCB,0,97,0,"Patient Care, Medical Research, Clinical Diagnostics, Database Management (SQL)","Human Anatomy, Biology, Healthcare",Doctor (MBBS)
+80.41,PCM,14,0,0,"Wireframing, Photoshop, Illustrator","Creativity, Governance, Illustration",Graphic/UI-UX Designer
+62.18,Arts,0,0,0,"Figma, Sketching, Photoshop","Genetics, Arts, Visual Communication, Photography",Graphic/UI-UX Designer
+93.66,PCM,43,0,0,"UI/UX Design, Wireframing, Data Visualization","Design, Gadgets, Visual Communication, Photography",Graphic/UI-UX Designer
+76.36,Commerce,82,0,95,"Excel, Tally","Accounting, Finance",Chartered Accountant (CA)
+78.33,PCM,88,0,0,"Legal Drafting, C++, Java","Problem Solving, Gadgets, Human Behavior, Software Development",Software Engineer
+55.23,Commerce,0,0,56,"Legal Drafting, Debating, Negotiation","Debating, Politics, Public Speaking",Lawyer
+78.54,PCM,100,0,0,"Web Development, Java","Gaming, Biotechnology, Technology",Software Engineer
+90.76,Arts,0,0,0,"Project Management, Communication, Active Listening","Human Behavior, Social Work",Psychologist
+96.32,PCB,0,91,0,"Patient Care, Wireframing, First Aid","Biology, Diseases, Healthcare",Doctor (MBBS)
+51.69,Arts,0,0,0,"UI/UX Design, Wireframing, Sketching","Creativity, Photography",Graphic/UI-UX Designer
+57.03,PCM,55,0,0,"Photoshop, Illustrator, Decision Making","Social Work, Arts, Illustration, Photography",Graphic/UI-UX Designer
+64.91,Arts,0,0,0,"Behavioral Analysis, Active Listening","Philosophy, Psychology, Counseling",Psychologist
+77.69,Commerce,20,0,21,"Negotiation, Critical Thinking","Constitution, Justice, Public Speaking",Lawyer
+69.69,PCM,19,0,0,"Leadership, Algorithms, Project Management","Public Policy, Marketing, Business",Business Administrator (MBA)
+70.05,PCB,0,91,0,"Negotiation, Medical Research, Clinical Diagnostics, Surgical Knots","Medicine, Business, Human Anatomy",Doctor (MBBS)
+58.75,Arts,0,0,0,"Decision Making, Active Listening, Conflict Resolution","Design, Psychology, Philosophy",Psychologist
+93.86,PCM,87,0,0,"Python, Algorithms, C++, Illustrator","Current Affairs, Gadgets, Coding, Technology",Software Engineer
+89.27,PCB,0,82,0,"Clinical Diagnostics, Surgical Knots","Medicine, Diseases, Human Anatomy",Doctor (MBBS)
+83.02,PCM,96,0,0,"Algorithms, Web Development, Java","Problem Solving, Gadgets, Civics, Technology",Software Engineer
+81.6,PCM,18,0,0,"C++, Photoshop, Illustrator","Design, Justice, Visual Communication, Photography",Graphic/UI-UX Designer
+79.0,Commerce,0,0,85,"Bookkeeping, Tax Auditing, Tally","Auditing, Governance, Accounting, Stock Market",Chartered Accountant (CA)
+95.3,Arts,0,0,0,"Analytical Thinking, Web Development, Public Speaking, Decision Making","Public Policy, History",Civil Service (IAS/IPS)
+98.76,Arts,0,0,0,"Analytical Thinking, Wireframing, Illustrator","Arts, Design, Photography",Graphic/UI-UX Designer
+84.5,PCM,85,0,0,"Communication, Python, Statistics","Problem Solving, History, Statistics, Mathematics",Data Scientist
+95.01,Commerce,31,0,49,"Debating, Critical Thinking","Politics, Law, Public Speaking",Lawyer
+97.93,PCB,0,80,0,"Microbiology, Bioinformatics, GST Compliance","Biotechnology, Scientific Research",Biotechnologist
+65.09,Commerce,0,0,61,"Excel, Project Management, C++, Presentation","Startups, Management, Business",Business Administrator (MBA)
+79.18,Arts,0,0,0,"Public Speaking, Decision Making","Social Service, History, Governance",Civil Service (IAS/IPS)
+75.79,Arts,0,0,0,"Communication, Empathy, Behavioral Analysis","Psychology, Human Behavior, Philosophy",Psychologist
+62.22,Commerce,14,0,2,"Legal Drafting, Debating","Gadgets, Justice, Law",Lawyer
+93.46,Arts,0,0,0,"Empathy, Active Listening, Web Development","Mental Health, Psychology",Psychologist
+97.43,Commerce,0,0,94,"Bookkeeping, Tax Auditing, Tally","Corporate Law, Stock Market, Finance",Chartered Accountant (CA)
+94.98,PCB,0,96,0,"Patient Care, Medical Research, Clinical Diagnostics","Microbiology, Diseases, Human Anatomy",Doctor (MBBS)
+75.79,Arts,0,0,0,"Legal Drafting, Debating, Critical Thinking, Project Management","Debating, Statistics, Law, Public Speaking",Lawyer
+90.21,PCM,99,0,0,"Data Visualization, SQL","Software Development, Problem Solving, Statistics, Mathematics",Data Scientist
+68.58,Commerce,0,0,69,"Legal Drafting, Debating, Tally, Public Speaking","Debating, Justice, Law, Photography",Lawyer
+92.25,PCM,98,0,0,"Data Visualization, Project Management, Statistics","Data Analysis, Statistics, Technology",Data Scientist
+78.49,Arts,0,0,0,"Debating, Negotiation, Critical Thinking","Politics, Public Speaking",Lawyer
+60.83,Commerce,90,0,82,"Bookkeeping, C++, Tally","Auditing, Data Analysis, Stock Market, Taxation",Chartered Accountant (CA)
+55.39,Arts,0,0,0,"Wireframing, Illustrator","Design, Photography",Graphic/UI-UX Designer
+78.49,Arts,0,0,0,"UI/UX Design, Behavioral Analysis, Conflict Resolution","Psychology, Human Behavior",Psychologist
+60.93,PCB,0,90,0,"Gene Sequencing, Lab Techniques, Public Speaking","Biology, Genetics",Biotechnologist
+73.3,PCM,86,0,0,"R Programming, Data Visualization, Statistics","AI, Mathematics, Technology",Data Scientist
+78.8,PCM,96,0,0,"C++, Bioinformatics, Java","Gaming, Problem Solving, Coding, Biotechnology",Software Engineer
+65.95,PCM,97,0,0,"Analytical Thinking, Python, Database Management (SQL), Java","Gaming, Software Development, Taxation",Software Engineer
+66.01,PCB,0,78,0,"Microbiology, Gene Sequencing, Bioinformatics, Negotiation","Scientific Research, Biology, Genetics",Biotechnologist
+86.3,PCB,0,80,0,"Microbiology, Lab Techniques","Biology, Accounting, Biotechnology, Lab Experiments",Biotechnologist
+68.65,Commerce,0,0,51,"Leadership, Empathy, Presentation, Marketing","Startups, Corporate Finance, Business",Business Administrator (MBA)
+82.24,PCM,49,0,0,"Figma, Wireframing, Strategic Planning","Illustration, Arts, Visual Communication",Graphic/UI-UX Designer
+93.15,PCB,0,85,0,"Medical Research, Surgical Knots, First Aid","Biology, Counseling, Human Anatomy",Doctor (MBBS)
+73.82,Arts,0,0,0,"Legal Drafting, Debating, Critical Thinking","Software Development, Debating, Law",Lawyer
+62.04,PCM,74,0,0,"UI/UX Design, Sketching, Figma","Illustration, Photography",Graphic/UI-UX Designer
+74.02,Arts,0,0,0,"Active Listening, Tax Auditing, Conflict Resolution","Social Work, Philosophy",Psychologist
+91.09,PCB,0,97,0,"Lab Techniques, Bioinformatics, PCR","Microbiology, Biotechnology",Biotechnologist
+73.16,PCM,31,0,0,"UI/UX Design, Sketching, Illustrator, Surgical Knots","Creativity, Visual Communication",Graphic/UI-UX Designer
+51.64,Arts,0,0,0,"Wireframing, Photoshop, Surgical Knots","Arts, Illustration",Graphic/UI-UX Designer
+82.58,PCM,82,0,0,"Wireframing, Presentation, Marketing, Strategic Planning","Entrepreneurship, Management, Business",Business Administrator (MBA)
+67.0,PCB,0,80,0,"Gene Sequencing, Lab Techniques, Public Speaking","Biology, Accounting, Genetics, Scientific Research",Biotechnologist
+83.5,PCM,44,0,0,"Analytical Thinking, Public Speaking","Public Policy, Politics, Current Affairs",Civil Service (IAS/IPS)
+89.03,PCM,99,0,0,"Microbiology, Python, Data Visualization, SQL","Problem Solving, AI, Mathematics, Public Speaking",Data Scientist
+87.41,Arts,0,0,0,"Behavioral Analysis, C++, Conflict Resolution","Arts, Psychology, Human Behavior",Psychologist
+78.07,PCB,0,91,0,"Patient Care, First Aid","Medicine, Diseases",Doctor (MBBS)
+97.25,Arts,0,0,0,"Leadership, Decision Making, Figma, Public Speaking","History, Current Affairs",Civil Service (IAS/IPS)
+67.69,PCM,83,0,0,"Project Management, Marketing","Startups, History, Business",Business Administrator (MBA)
+93.91,PCM,94,0,0,"Marketing, Web Development, Database Management (SQL), Java","Software Development, Gadgets, Coding",Software Engineer
+82.24,PCM,89,0,0,"Machine Learning, Statistics, Strategic Planning","Data Analysis, Constitution, Mathematics, Technology",Data Scientist
+82.43,PCB,0,41,0,"Leadership, UI/UX Design, Public Speaking","Public Policy, Social Service, History",Civil Service (IAS/IPS)
+75.22,PCM,91,0,0,"R Programming, Wireframing, SQL","Problem Solving, AI",Data Scientist
+84.38,PCM,57,0,0,"Leadership, Analytical Thinking, Public Speaking","Governance, Public Policy, Civics, Scientific Research",Civil Service (IAS/IPS)
+75.97,PCB,0,90,0,"Patient Care, First Aid, Surgical Knots","Corporate Finance, Biology, Diseases, Human Anatomy",Doctor (MBBS)
+84.06,PCM,99,0,0,"Python, Data Visualization, Machine Learning","AI, Statistics, Accounting",Data Scientist
+70.01,Arts,0,0,0,"UI/UX Design, Algorithms, Figma","Creativity, Design, Biology, Visual Communication",Graphic/UI-UX Designer
+82.28,PCM,100,0,0,"Active Listening, Algorithms, C++","Gaming, Problem Solving",Software Engineer
+84.74,PCB,0,91,0,"Microbiology, Gene Sequencing, Lab Techniques, Debating","Microbiology, Biology, Management",Biotechnologist
+73.86,Arts,0,0,0,"Communication, Behavioral Analysis, Active Listening, Figma","Counseling, Social Work, Philosophy",Psychologist
+94.54,PCM,83,0,0,"Machine Learning, Statistics","Data Analysis, Gadgets, Statistics, Technology",Data Scientist
+97.77,PCM,75,0,0,"Conflict Resolution, Algorithms, Web Development, Java","Problem Solving, Software Development",Software Engineer
+66.78,Commerce,0,0,89,"Bookkeeping, Tax Auditing, Financial Modeling","History, Accounting, Stock Market",Chartered Accountant (CA)
+95.13,Commerce,28,0,55,"Leadership, Presentation, Strategic Planning","Startups, Social Service, Management, Marketing",Business Administrator (MBA)
+85.41,PCB,0,71,0,"Gene Sequencing, Bioinformatics","Microbiology, Biotechnology, Scientific Research",Civil Service (IAS/IPS)
+90.83,PCM,85,0,0,"Python, Machine Learning, SQL, Conflict Resolution","Data Analysis, Statistics, AI",Data Scientist
+78.84,Commerce,0,0,93,"Bookkeeping, Tax Auditing, Surgical Knots","Corporate Law, Human Anatomy, Taxation",Chartered Accountant (CA)
+87.82,Commerce,0,0,82,"Excel, Communication, Financial Modeling","Corporate Law, Constitution, Auditing",Lawyer
+84.05,Arts,0,0,0,"UI/UX Design, Wireframing, C++","Arts, Finance, Photography",Graphic/UI-UX Designer
+73.13,PCM,73,0,0,"UI/UX Design, Sketching, Bioinformatics","Visual Communication, Photography",Graphic/UI-UX Designer
+57.3,Arts,0,0,0,"Legal Drafting, Communication, Active Listening","Social Work, Philosophy",Psychologist
+95.93,PCM,83,0,0,"R Programming, Data Visualization, SQL","Data Analysis, Problem Solving",Data Scientist
+96.92,PCM,89,0,0,"Statistics, SQL","Problem Solving, Lab Experiments, Mathematics, Technology",Data Scientist
+85.83,Arts,0,0,0,"PCR, Behavioral Analysis, Conflict Resolution","Mental Health, Public Policy, Psychology, Social Work",Psychologist
+89.09,PCM,58,0,0,"Leadership, Presentation, Marketing","Scientific Research, Startups, Corporate Finance, Business",Business Administrator (MBA)
+84.93,PCB,0,90,0,"Gene Sequencing, Bioinformatics, GST Compliance","Microbiology, Biology, Coding, Lab Experiments",Biotechnologist
+85.49,Commerce,11,0,93,"Analytical Thinking, Report Writing, Public Speaking","Public Policy, Entrepreneurship, Current Affairs",Civil Service (IAS/IPS)
+75.99,PCB,0,73,0,"Microbiology, PCR","Lab Experiments, Scientific Research",Biotechnologist
+82.16,PCB,0,91,0,"Microbiology, Gene Sequencing, Python, Lab Techniques","Gaming, Biotechnology, Genetics",Biotechnologist
+92.91,PCM,98,0,0,"Python, Algorithms, Photoshop, Java","Gaming, Problem Solving, Software Development",Software Engineer
+88.2,PCM,78,0,0,"Leadership, Presentation, Marketing, PCR","Healthcare, Management, Business",Business Administrator (MBA)
+76.93,PCM,90,0,0,"Python, Algorithms, Clinical Diagnostics, Java","Gadgets, Coding, Visual Communication",Software Engineer
+65.29,PCM,69,0,0,"Excel, Debating, Project Management, Presentation","Corporate Finance, Business",Business Administrator (MBA)
+87.31,PCM,87,0,0,"R Programming, Gene Sequencing, Data Visualization, Statistics","Problem Solving, Diseases, Statistics, Mathematics",Data Scientist
+83.52,PCB,0,32,0,"UI/UX Design, Report Writing, Decision Making","Governance, Coding, Civics, Current Affairs",Civil Service (IAS/IPS)
+94.61,PCM,59,0,0,"Leadership, Bookkeeping, Project Management, Presentation","Management, Marketing, Finance",Business Administrator (MBA)
+80.72,PCM,98,0,0,"R Programming, Python, Data Visualization","Data Analysis, Statistics, Mathematics",Graphic/UI-UX Designer
+57.62,Arts,0,0,0,"Communication, Empathy","Philosophy, Mental Health, Social Work",Graphic/UI-UX Designer
+85.4,Arts,0,0,0,"Leadership, Analytical Thinking, Public Speaking","Civics, Public Policy, Governance",Civil Service (IAS/IPS)
+83.46,Commerce,0,0,85,"Excel, Bookkeeping, Financial Modeling","Auditing, Finance",Chartered Accountant (CA)
+91.42,Arts,0,0,0,"Leadership, Analytical Thinking, Report Writing","Problem Solving, Social Service, History",Civil Service (IAS/IPS)
+85.48,Commerce,58,0,6,"Debating, Figma, Public Speaking","Debating, Politics, Helping People, Public Speaking",Lawyer
+73.75,Arts,0,0,0,"Legal Drafting, Debating, GST Compliance","Debating, Psychology, Constitution, Public Speaking",Lawyer
+67.91,PCM,7,0,0,"Excel, Negotiation, Marketing","Startups, Entrepreneurship, Marketing",Business Administrator (MBA)
+78.72,Commerce,29,0,46,"Analytical Thinking, Decision Making, Active Listening, Public Speaking","History, Governance, Finance",Civil Service (IAS/IPS)
+88.18,Arts,0,0,0,"Public Speaking, Report Writing, Decision Making","Public Policy, Social Service, History",Civil Service (IAS/IPS)
+75.73,Commerce,0,0,83,"Project Management, Marketing","Management, Mathematics, Business",Chartered Accountant (CA)
+70.43,Commerce,0,0,74,"Legal Drafting, Critical Thinking, Public Speaking","Constitution, Politics",Lawyer
+86.08,PCM,73,0,0,"Excel, Java, Strategic Planning","Social Service, Entrepreneurship, Marketing",Business Administrator (MBA)
+70.55,PCB,0,84,0,"Patient Care, Clinical Diagnostics, Lab Techniques, Surgical Knots","Biology, Diseases, Biotechnology",Doctor (MBBS)
+82.28,PCM,71,0,0,"Presentation, Marketing","Auditing, Startups, Corporate Finance",Civil Service (IAS/IPS)
+97.0,Arts,0,0,0,"Legal Drafting, Negotiation, Critical Thinking, Java","Constitution, Public Speaking",Lawyer
+65.03,Arts,0,0,0,"Legal Drafting, Critical Thinking, Public Speaking","Constitution, Politics, Entrepreneurship, Public Speaking",Lawyer
+68.28,PCM,92,0,0,"Algorithms, Database Management (SQL), Java","Problem Solving, Coding, Psychology, Software Development",Software Engineer
+78.3,Commerce,54,0,52,"Debating, Negotiation, Database Management (SQL)","Politics, Justice, Visual Communication, Public Speaking",Lawyer
+82.18,PCB,0,72,0,"Gene Sequencing, Machine Learning, PCR","Data Analysis, Microbiology, Lab Experiments, Scientific Research",Biotechnologist
+98.55,PCB,0,96,0,"Microbiology, Gene Sequencing, Lab Techniques, Clinical Diagnostics","Microbiology, Law, Scientific Research",Biotechnologist
+97.36,PCM,79,0,0,"Bioinformatics, Algorithms, C++, Database Management (SQL)","Gadgets, Software Development, Technology",Software Engineer
+77.05,PCM,49,0,0,"UI/UX Design, Figma, Strategic Planning","Illustration, Visual Communication",Graphic/UI-UX Designer
+90.93,Arts,0,0,0,"Communication, Behavioral Analysis","Mental Health, Psychology, Marketing",Psychologist
+76.05,Arts,0,0,0,"Analytical Thinking, Report Writing, Decision Making","Auditing, Governance, Civics, Current Affairs",Civil Service (IAS/IPS)
+88.62,Commerce,9,0,48,"Leadership, Conflict Resolution, Marketing, Strategic Planning","Entrepreneurship, Marketing",Business Administrator (MBA)
+75.09,PCM,79,0,0,"R Programming, Python, Algorithms, Java","Problem Solving, Coding, Lab Experiments",Software Engineer
+94.73,PCM,99,0,0,"Figma, C++, Web Development, Database Management (SQL)","Coding, Software Development, Technology",Software Engineer
+61.19,Arts,0,0,0,"Communication, Behavioral Analysis, Empathy","Philosophy, Mental Health, Social Work",Psychologist
+79.61,PCB,0,98,0,"First Aid, Clinical Diagnostics","Biology, Human Anatomy",Doctor (MBBS)
+72.4,PCB,0,74,0,"Bioinformatics, PCR","Public Policy, Biotechnology, Scientific Research",Biotechnologist
+83.16,Arts,0,0,0,"Leadership, Report Writing, Database Management (SQL)","Microbiology, History, Civics",Civil Service (IAS/IPS)
+82.61,Arts,0,0,0,"Wireframing, Photoshop, Illustrator","Auditing, Arts, Illustration",Graphic/UI-UX Designer
+89.76,Commerce,68,0,2,"Leadership, Project Management, Strategic Planning","Photography, Startups, Marketing, Business",Business Administrator (MBA)
+61.73,Commerce,5,0,42,"Legal Drafting, UI/UX Design, Debating","Constitution, Governance, Public Speaking",Lawyer
+86.25,Commerce,62,0,53,"Analytical Thinking, Data Visualization, Decision Making","Problem Solving, Public Policy, Current Affairs",Civil Service (IAS/IPS)
+72.5,PCB,0,94,0,"Gene Sequencing, Algorithms, Bioinformatics, PCR","Biotechnology, Lab Experiments, Scientific Research",Biotechnologist
+80.75,PCM,40,0,0,"UI/UX Design, Photoshop","Illustration, Visual Communication",Graphic/UI-UX Designer
+84.02,Commerce,35,0,17,"Legal Drafting, Figma, Critical Thinking, Public Speaking","Constitution, Law",Lawyer
+69.67,Commerce,0,0,69,"Patient Care, Negotiation, Public Speaking","Constitution, Justice, Taxation",Lawyer
+61.9,Commerce,78,0,85,"Excel, Bookkeeping, C++, GST Compliance","Public Speaking, Taxation, Stock Market, Finance",Chartered Accountant (CA)
+59.09,PCM,37,0,0,"Marketing, Sketching, Illustrator","Design, Visual Communication, Photography",Graphic/UI-UX Designer
+95.03,Arts,0,0,0,"Legal Drafting, UI/UX Design, Figma, Illustrator","Illustration, Design, Visual Communication",Graphic/UI-UX Designer
+59.76,Arts,0,0,0,"Figma, Wireframing, Illustrator","Arts, Design, Stock Market, Illustration",Graphic/UI-UX Designer
+86.18,Arts,0,0,0,"Empathy, Active Listening, Conflict Resolution","Philosophy, Counseling",Psychologist
+65.13,PCB,0,85,0,"Excel, Microbiology, Bioinformatics","Biology, Genetics, Scientific Research",Biotechnologist
+58.86,Arts,0,0,0,"Negotiation, Public Speaking","Software Development, Debating, Justice, Constitution",Lawyer
+84.34,Arts,0,0,0,"Machine Learning, Active Listening, Conflict Resolution","Psychology, Human Behavior, Counseling",Psychologist
+62.88,Commerce,9,0,48,"Sketching, Presentation, Marketing","Entrepreneurship, Management, Corporate Finance",Business Administrator (MBA)
+97.43,Commerce,56,0,81,"Tax Auditing, Tally","Scientific Research, Accounting, Stock Market, Taxation",Chartered Accountant (CA)
+74.91,Arts,0,0,0,"Figma, Wireframing","Arts, Design, Helping People",Graphic/UI-UX Designer
+93.49,PCM,78,0,0,"Figma, Wireframing, Illustrator","Gaming, Arts, Design, Illustration",Graphic/UI-UX Designer
+79.06,Commerce,63,0,84,"Financial Modeling, GST Compliance","Finance, Diseases, Stock Market, Taxation",Chartered Accountant (CA)
+81.19,Arts,0,0,0,"Empathy, Active Listening, Conflict Resolution","Mental Health, Counseling",Psychologist
+85.78,Commerce,0,0,81,"Excel, Financial Modeling, GST Compliance","Healthcare, Accounting, Finance",Chartered Accountant (CA)
+74.07,Arts,0,0,0,"Legal Drafting, UI/UX Design, Critical Thinking, Public Speaking","Debating, Management, Justice, Public Speaking",Lawyer
+94.73,PCM,97,0,0,"Python, Statistics","Data Analysis, Software Development, Technology",Data Scientist
+62.82,PCB,0,79,0,"Microbiology, Presentation, Lab Techniques, PCR","Scientific Research, Lab Experiments, Biotechnology",Biotechnologist
+88.39,PCB,0,91,0,"First Aid, Clinical Diagnostics","Healthcare, Arts, Biology, Human Anatomy",Doctor (MBBS)
+94.58,Commerce,46,0,57,"Debating, Negotiation, Marketing","Problem Solving, Constitution, Politics, Law",Lawyer
+87.95,PCM,99,0,0,"R Programming, Data Visualization, Machine Learning","Statistics, AI",Software Engineer
+84.96,PCB,0,35,0,"Leadership, Decision Making, Public Speaking","Creativity, Social Service, Current Affairs",Civil Service (IAS/IPS)
+98.0,PCM,94,0,0,"R Programming, Data Visualization, Statistics","Problem Solving, Mathematics",Data Scientist
+82.53,Commerce,77,0,91,"Tax Auditing, Tally","Auditing, Biology, Taxation",Chartered Accountant (CA)
+69.36,Arts,0,0,0,"Communication, Behavioral Analysis","Mental Health, Human Behavior, Stock Market, Counseling",Psychologist
+74.93,PCB,0,75,0,"Report Writing, Microbiology, Gene Sequencing, Lab Techniques","Microbiology, Biology, Scientific Research",Biotechnologist
+97.29,Commerce,5,0,35,"Analytical Thinking, Marketing, Strategic Planning","Marketing, Business",Business Administrator (MBA)
+91.33,PCM,38,0,0,"Leadership, Excel, Project Management, Surgical Knots","Startups, Entrepreneurship, Management",Business Administrator (MBA)
+86.32,PCM,96,0,0,"Python, Algorithms, C++","Gaming, Gadgets, Governance, Software Development",Software Engineer
+67.88,PCM,28,0,0,"Excel, Project Management, Marketing","Entrepreneurship, Management, Business",Business Administrator (MBA)
+89.13,Commerce,0,0,53,"Leadership, GST Compliance, Decision Making","Social Service, Civics, Current Affairs",Civil Service (IAS/IPS)
+63.17,Commerce,2,0,71,"R Programming, Negotiation, Critical Thinking","Debating, Law, Constitution, Business",Lawyer
+90.44,PCB,0,81,0,"Analytical Thinking, Clinical Diagnostics, Surgical Knots","Human Anatomy, Biology, Healthcare",Doctor (MBBS)
+77.93,PCM,82,0,0,"Machine Learning, Bookkeeping, Statistics","Data Analysis, Problem Solving, AI",Data Scientist
+84.18,Commerce,0,0,3,"Leadership, Analytical Thinking, Report Writing","History, Governance, Current Affairs",Civil Service (IAS/IPS)
+75.36,Arts,0,0,0,"Negotiation, SQL, Public Speaking","Constitution, Justice, Public Speaking",Lawyer
+78.42,PCM,77,0,0,"Python, Wireframing, Algorithms, Database Management (SQL)","Problem Solving, Coding",Software Engineer
+95.12,Commerce,80,0,100,"Financial Modeling, Tally","Corporate Law, Accounting, Auditing",Chartered Accountant (CA)
+69.77,Commerce,0,0,80,"Leadership, Strategic Planning","Public Speaking, Startups, Entrepreneurship, Business",Business Administrator (MBA)
+82.34,Arts,0,0,0,"UI/UX Design, Illustrator","Corporate Finance, Visual Communication, Photography",Graphic/UI-UX Designer
+62.69,Commerce,0,0,99,"Financial Modeling, GST Compliance","Corporate Law, Auditing",Chartered Accountant (CA)
+73.99,Arts,0,0,0,"UI/UX Design, Sketching, Photoshop","Visual Communication, Photography",Graphic/UI-UX Designer
+92.31,PCB,0,81,0,"Patient Care, Clinical Diagnostics","Medicine, Human Anatomy, Healthcare",Doctor (MBBS)
+71.13,Commerce,89,0,84,"Excel, GST Compliance, Java, Tally","Stock Market, Finance",Chartered Accountant (CA)
+88.92,Arts,0,0,0,"Communication, Behavioral Analysis","Mental Health, Psychology, Counseling",Psychologist
+74.53,PCB,0,87,0,"Communication, First Aid, Clinical Diagnostics, Surgical Knots","Management, Biology, Helping People",Doctor (MBBS)
+86.84,PCM,92,0,0,"Leadership, Report Writing, Statistics, Public Speaking","Civics, Current Affairs",Business Administrator (MBA)
+90.21,Commerce,20,0,19,"Debating, Active Listening, Critical Thinking, Public Speaking","Data Analysis, Debating, Politics, Public Speaking",Lawyer
+77.95,Arts,0,0,0,"UI/UX Design, Negotiation, Photoshop","Arts, Visual Communication",Graphic/UI-UX Designer
+98.7,PCB,0,83,0,"Gene Sequencing, Lab Techniques, Bioinformatics","Scientific Research, Counseling, Lab Experiments, Genetics",Biotechnologist
+83.34,Commerce,0,0,96,"Bookkeeping, Tally","Accounting, Law, Taxation",Civil Service (IAS/IPS)
+92.44,PCM,95,0,0,"Python, SQL, Tax Auditing","Data Analysis, AI, Mathematics",Data Scientist
+72.98,PCM,86,0,0,"Python, Gene Sequencing, Algorithms, Java","Gaming, Photography, Coding, Technology",Software Engineer
+81.08,Commerce,0,0,24,"Leadership, Excel, Project Management, Communication","Corporate Finance, Business",Business Administrator (MBA)
+88.09,PCM,59,0,0,"Leadership, Analytical Thinking","Governance, Civics",Civil Service (IAS/IPS)
+77.22,Commerce,47,0,95,"Conflict Resolution, Tally, Bookkeeping, Financial Modeling","Corporate Law, Accounting",Chartered Accountant (CA)
+83.67,PCM,8,0,0,"Figma, Sketching, Wireframing","Creativity, Accounting, Visual Communication",Graphic/UI-UX Designer
+79.98,Arts,0,0,0,"Sketching, Wireframing","Illustration, Problem Solving, Visual Communication",Psychologist
+79.04,PCM,86,0,0,"Empathy, Data Visualization, Statistics","Constitution, AI, Mathematics",Data Scientist
+87.02,PCB,0,98,0,"Patient Care, First Aid, Clinical Diagnostics","Problem Solving, Helping People, Diseases, Healthcare",Doctor (MBBS)
+65.1,PCM,24,0,0,"UI/UX Design, Sketching, Wireframing, Java","Photography, Illustration, Visual Communication",Graphic/UI-UX Designer
+84.47,PCM,96,0,0,"Algorithms, C++, Web Development","Problem Solving, Gadgets, Entrepreneurship, Coding",Software Engineer
+72.08,PCM,90,0,0,"Data Visualization, Statistics, Bioinformatics","Problem Solving, AI, Technology",Data Scientist
+92.11,Arts,0,0,0,"Legal Drafting, Behavioral Analysis, Conflict Resolution","Human Behavior, Philosophy",Psychologist
+81.45,Commerce,0,0,82,"Excel, Public Speaking, Bookkeeping, Financial Modeling","Auditing, Stock Market",Chartered Accountant (CA)
+97.94,PCM,20,0,0,"Leadership, Analytical Thinking, Presentation, Decision Making","History, Current Affairs",Civil Service (IAS/IPS)
+92.9,PCM,89,0,0,"Excel, Python, Database Management (SQL), Java","Healthcare, Gaming, Technology",Software Engineer
+83.95,PCM,97,0,0,"SQL, Machine Learning, Statistics","Data Analysis, Problem Solving, Medicine, Mathematics",Data Scientist
+57.13,Arts,0,0,0,"Empathy, Behavioral Analysis, Conflict Resolution","Human Behavior, Genetics, Philosophy",Psychologist
+74.27,PCM,88,0,0,"Data Visualization, Machine Learning, Statistics, GST Compliance","Data Analysis, Governance, AI, Mathematics",Data Scientist
+64.48,Commerce,0,0,95,"Bookkeeping, Tax Auditing, Financial Modeling","Auditing, Corporate Finance, Accounting, Taxation",Chartered Accountant (CA)
+89.35,Commerce,0,0,44,"Excel, Negotiation, Public Speaking","Debating, Taxation, Law, Public Speaking",Lawyer
+96.62,Arts,0,0,0,"Empathy, Active Listening","Philosophy, Mental Health, Lab Experiments, Social Work",Psychologist
+82.96,Commerce,0,0,80,"Leadership, Presentation, Bioinformatics, Strategic Planning","Startups, Entrepreneurship, Management, Visual Communication",Business Administrator (MBA)
+89.3,Commerce,0,0,89,"GST Compliance, Bookkeeping, Financial Modeling","Management, Accounting, Finance",Chartered Accountant (CA)
+95.52,PCM,92,0,0,"Data Visualization, Machine Learning, SQL","Problem Solving, Mathematics",Data Scientist
+91.46,PCB,0,75,0,"Python, Lab Techniques, Bioinformatics","Microbiology, Finance, Scientific Research",Biotechnologist
+78.42,PCM,87,0,0,"Empathy, Algorithms, Database Management (SQL), Java","Coding, Software Development",Software Engineer
+87.71,Commerce,0,0,94,"Excel, Tally, Clinical Diagnostics, GST Compliance","Corporate Law, Stock Market",Chartered Accountant (CA)
+83.9,PCB,0,96,0,"Gene Sequencing, Negotiation, PCR","Genetics, Entrepreneurship, Biotechnology, Scientific Research",Biotechnologist
+73.85,Commerce,0,0,95,"Excel, Bookkeeping, Financial Modeling","Corporate Law, History, Auditing, Stock Market",Chartered Accountant (CA)
+97.17,PCB,0,98,0,"First Aid, Clinical Diagnostics","Medicine, Diseases, Human Anatomy",Doctor (MBBS)
+72.24,PCM,98,0,0,"R Programming, Data Visualization, Machine Learning, Database Management (SQL)","Data Analysis, Justice, Statistics, Mathematics",Data Scientist
+97.39,PCB,0,86,0,"Strategic Planning, Medical Research, Surgical Knots","Corporate Law, Biology, Human Anatomy",Doctor (MBBS)
+76.19,PCM,88,0,0,"Algorithms, C++, Database Management (SQL)","Gaming, Microbiology, Coding",Software Engineer
+77.35,PCB,0,64,0,"Leadership, Report Writing, Public Speaking","Public Policy, Social Service, Visual Communication",Civil Service (IAS/IPS)
+88.32,PCB,0,83,0,"Public Speaking, Microbiology, PCR","Biology, Genetics, Scientific Research",Biotechnologist
+66.58,PCB,0,79,0,"Lab Techniques, Bioinformatics, PCR","Microbiology, Finance, Lab Experiments, Scientific Research",Biotechnologist
+82.34,PCB,0,85,0,"Financial Modeling, Medical Research, Surgical Knots","Medicine, Civics, Diseases, Human Anatomy",Doctor (MBBS)
+74.1,PCB,0,76,0,"SQL, Lab Techniques, Bioinformatics, PCR","Biology, Genetics, Scientific Research",Biotechnologist
+98.16,PCB,0,89,0,"SQL, Clinical Diagnostics, Surgical Knots","Biology, Helping People, Current Affairs, Healthcare",Doctor (MBBS)
+71.82,Commerce,15,0,40,"Legal Drafting, Empathy, Debating, Critical Thinking","Debating, Justice",Lawyer
+93.07,Commerce,80,0,94,"GST Compliance, Tax Auditing, Financial Modeling","Auditing, Corporate Law, Debating, Accounting",Chartered Accountant (CA)
+93.56,PCB,0,28,0,"Leadership, Wireframing, Public Speaking","Mental Health, History, Governance",Civil Service (IAS/IPS)
+77.27,Commerce,73,0,92,"Legal Drafting, Bookkeeping, GST Compliance","Corporate Law, Stock Market, Finance",Chartered Accountant (CA)
+93.4,PCM,29,0,0,"Report Writing, Medical Research, Public Speaking","Public Policy, Civics, Current Affairs",Civil Service (IAS/IPS)
+91.1,Commerce,72,0,74,"Debating, Negotiation, Critical Thinking","Human Behavior, Justice, Law, Public Speaking",Lawyer
+61.13,PCB,0,72,0,"Gene Sequencing, Photoshop, Bioinformatics","Microbiology, Biotechnology, Genetics",Biotechnologist
+97.25,PCM,89,0,0,"Data Visualization, Algorithms, C++","Gaming, Coding",Software Engineer
+57.22,Commerce,0,0,50,"Negotiation, Public Speaking","Constitution, Justice, Stock Market, Debating",Lawyer
+70.99,Commerce,79,0,4,"Leadership, Marketing","Corporate Finance, Business",Business Administrator (MBA)
+86.2,Arts,0,0,0,"UI/UX Design, Communication, Behavioral Analysis, Active Listening","Mental Health, Software Development, Counseling",Psychologist
+80.86,PCB,0,81,0,"Statistics, First Aid, Clinical Diagnostics","Medicine, Helping People, Healthcare",Doctor (MBBS)
+65.93,PCB,0,75,0,"Microbiology, Gene Sequencing, Algorithms, Bioinformatics","Scientific Research, Data Analysis, Biotechnology, Genetics",Biotechnologist
+90.51,Commerce,0,0,93,"Excel, Tally","Corporate Law, Stock Market, Taxation",Chartered Accountant (CA)
+97.66,PCM,97,0,0,"R Programming, Statistics, SQL, Illustrator","Data Analysis, Statistics, Technology",Data Scientist
+79.31,PCB,0,96,0,"Patient Care, Medical Research, SQL","Politics, Helping People, Human Anatomy",Doctor (MBBS)
+85.67,PCM,41,0,0,"Figma, Report Writing, Photoshop","Photography, Management, Illustration, Visual Communication",Graphic/UI-UX Designer
+75.61,Commerce,47,0,97,"Excel, Financial Modeling, Statistics, GST Compliance","Stock Market, Taxation",Chartered Accountant (CA)
+76.09,Arts,0,0,0,"Wireframing, Photoshop","Design, Stock Market, Visual Communication",Graphic/UI-UX Designer
+75.21,Arts,0,0,0,"Empathy, Figma, Photoshop, Illustrator","Arts, Design, Biology, Illustration",Graphic/UI-UX Designer
+92.88,PCM,83,0,0,"Behavioral Analysis, C++, Database Management (SQL), Java","Software Development, Management, Coding",Software Engineer
+92.79,Arts,0,0,0,"Legal Drafting, Debating, Critical Thinking","Corporate Law, Constitution, Politics",Lawyer
+92.69,Arts,0,0,0,"Wireframing, Tax Auditing, Illustrator","Creativity, Visual Communication, Business",Graphic/UI-UX Designer
+89.17,PCB,0,63,0,"Leadership, Report Writing, Medical Research, Public Speaking","Law, Civics, Current Affairs",Civil Service (IAS/IPS)
+74.01,PCM,99,0,0,"Algorithms, Web Development, Conflict Resolution","Gadgets, Current Affairs, Technology",Software Engineer
+75.38,PCM,86,0,0,"Web Development, Algorithms, C++","Software Development, Corporate Law, Gadgets, Coding",Software Engineer
+93.68,PCB,0,93,0,"Gene Sequencing, Bioinformatics, PCR","Microbiology, Lab Experiments, Scientific Research",Civil Service (IAS/IPS)
+89.55,Commerce,90,0,95,"Excel, Tax Auditing, Tally","Auditing, Stock Market",Chartered Accountant (CA)
+91.76,PCM,81,0,0,"R Programming, Machine Learning, Public Speaking","Psychology, AI, Mathematics, Technology",Data Scientist
+87.98,PCB,0,74,0,"Microbiology, Lab Techniques","Microbiology, Entrepreneurship, Scientific Research",Biotechnologist
+62.0,Commerce,53,0,97,"Financial Modeling, Tax Auditing, GST Compliance","Accounting, Stock Market, Social Work",Business Administrator (MBA)
+86.07,PCM,84,0,0,"R Programming, Data Visualization, GST Compliance","Data Analysis, AI",Data Scientist
+63.15,PCB,0,90,0,"Microbiology, Bioinformatics","Marketing, Microbiology, Biology, Lab Experiments",Biotechnologist
+62.15,Commerce,0,0,46,"Legal Drafting, Debating, Critical Thinking","Debating, Constitution",Lawyer
+93.41,PCB,0,90,0,"Presentation, Lab Techniques, Bioinformatics","Microbiology, Biology, Biotechnology",Biotechnologist
+97.1,Commerce,30,0,58,"Legal Drafting, Algorithms, Critical Thinking","Debating, Governance, Constitution",Lawyer
+60.78,Arts,0,0,0,"Legal Drafting, Empathy, Behavioral Analysis","Mental Health, Human Behavior, AI, Counseling",Psychologist
+78.44,PCB,0,76,0,"Legal Drafting, Analytical Thinking, Public Speaking","Public Policy, Microbiology, History, Current Affairs",Civil Service (IAS/IPS)
+78.32,PCM,84,0,0,"C++, Database Management (SQL)","Gadgets, Software Development, Technology",Software Engineer
+81.63,Arts,0,0,0,"Leadership, Python, Decision Making","Social Service, History, Civics",Civil Service (IAS/IPS)
+65.06,Commerce,17,0,44,"Legal Drafting, Negotiation, C++","Constitution, Debating",Lawyer
+74.23,PCM,75,0,0,"Leadership, Web Development, C++, Java","Gaming, Gadgets",Software Engineer
+82.54,Commerce,0,0,17,"Excel, Strategic Planning","Corporate Finance, Marketing, Business",Business Administrator (MBA)
+81.38,PCB,0,70,0,"Excel, Microbiology, Bioinformatics, PCR","Biology, Biotechnology, Genetics",Biotechnologist
+75.12,Arts,0,0,0,"Behavioral Analysis, Active Listening","Management, Human Behavior, Social Work, Philosophy",Psychologist
+94.51,Arts,0,0,0,"Legal Drafting, Excel, Negotiation","Debating, Justice, Public Speaking",Lawyer
+88.92,Commerce,0,0,13,"Leadership, Project Management, Marketing","Management, Corporate Finance, Marketing, Public Speaking",Business Administrator (MBA)
+75.02,PCM,85,0,0,"Leadership, Decision Making, Presentation, Public Speaking","Social Service, Stock Market, Current Affairs",Civil Service (IAS/IPS)
+69.39,PCM,78,0,0,"Project Management, C++, Database Management (SQL)","Gaming, Civics, Software Development",Software Engineer
+63.89,PCM,65,0,0,"UI/UX Design, Wireframing, Algorithms, Photoshop","Arts, Governance, Illustration, Photography",Graphic/UI-UX Designer
+61.16,Arts,0,0,0,"Negotiation, Critical Thinking","Debating, Management, Justice",Lawyer
+74.86,PCM,37,0,0,"UI/UX Design, Database Management (SQL), Illustrator","Illustration, Photography",Graphic/UI-UX Designer
+96.98,Commerce,0,0,85,"Tally, GST Compliance","Auditing, Human Anatomy, Taxation",Chartered Accountant (CA)
+92.27,PCM,100,0,0,"R Programming, SQL, Lab Techniques","Problem Solving, Technology",Data Scientist
+75.12,PCM,6,0,0,"UI/UX Design, Algorithms, Figma","Creativity, Visual Communication",Graphic/UI-UX Designer
+74.58,PCB,0,96,0,"Medical Research, First Aid, Clinical Diagnostics","Biology, Healthcare",Doctor (MBBS)
+94.63,PCB,0,72,0,"Gene Sequencing, Lab Techniques, Database Management (SQL), PCR","Civics, Lab Experiments, Scientific Research",Biotechnologist
+67.42,Commerce,35,0,56,"Legal Drafting, Critical Thinking, Public Speaking","Debating, Justice, Constitution",Lawyer
+68.39,Arts,0,0,0,"Communication, Behavioral Analysis, Active Listening","Philosophy, Public Policy, Psychology, Counseling",Psychologist
+91.06,PCM,90,0,0,"Algorithms, C++, Database Management (SQL)","Gadgets, Software Development",Software Engineer
+65.32,Commerce,36,0,65,"Leadership, Strategic Planning","Startups, Marketing",Business Administrator (MBA)
+94.7,PCB,0,94,0,"Medical Research, First Aid","Healthcare, Design, Biology, Human Anatomy",Doctor (MBBS)
+72.28,PCB,0,91,0,"Patient Care, First Aid","Helping People, Diseases, Healthcare",Doctor (MBBS)
+82.21,Arts,0,0,0,"Communication, Active Listening","Mental Health, Psychology, Social Work",Psychologist
+50.39,Arts,0,0,0,"Sketching, Figma, Illustrator, PCR","Arts, Illustration, Visual Communication",Graphic/UI-UX Designer
+72.5,PCB,0,91,0,"Patient Care, First Aid, Conflict Resolution, Surgical Knots","Healthcare, Human Anatomy",Doctor (MBBS)
+76.9,PCM,94,0,0,"C++, Database Management (SQL)","Problem Solving, Coding",Software Engineer
+72.57,PCM,33,0,0,"Project Management, First Aid, Strategic Planning","Startups, Marketing, Lab Experiments",Business Administrator (MBA)
+66.6,Commerce,60,0,37,"Project Management, Presentation","Management, Corporate Finance, Lab Experiments, Business",Business Administrator (MBA)
+73.96,PCM,89,0,0,"R Programming, Data Visualization","Problem Solving, Mathematics, Technology",Data Scientist
+63.08,Arts,0,0,0,"Analytical Thinking, Communication, Active Listening, Conflict Resolution","Human Behavior, Social Work",Psychologist
+72.01,PCM,36,0,0,"Leadership, Excel","Startups, Marketing",Business Administrator (MBA)
+76.7,PCB,0,97,0,"Patient Care, Medical Research","Healthcare, Helping People, Human Anatomy",Doctor (MBBS)
+87.14,PCB,0,82,0,"Machine Learning, Medical Research, Surgical Knots","Medicine, Helping People",Doctor (MBBS)
+60.4,Commerce,72,0,83,"Excel, Tally","History, Accounting, Taxation",Chartered Accountant (CA)
+75.77,Commerce,0,0,88,"Leadership, Report Writing, Marketing, Strategic Planning","Data Analysis, Startups, Management, Corporate Finance",Business Administrator (MBA)
+82.04,PCM,14,0,0,"Leadership, Excel, Analytical Thinking, Project Management","Corporate Finance, Marketing",Business Administrator (MBA)
+77.42,PCM,76,0,0,"Excel, Python, C++, Java","Gadgets, Software Development",Software Engineer
+74.73,PCM,86,0,0,"Data Visualization, Machine Learning, Photoshop","Data Analysis, Mathematics",Data Scientist
+89.74,PCM,30,0,0,"Leadership, Analytical Thinking, Decision Making","Social Service, Civics",Civil Service (IAS/IPS)
+88.44,Arts,0,0,0,"Communication, Gene Sequencing, Conflict Resolution","Psychology, Human Behavior, Philosophy",Psychologist
+81.82,PCM,42,0,0,"Figma, Wireframing, Photoshop, Decision Making","Illustration, Visual Communication",Graphic/UI-UX Designer
+60.28,Arts,0,0,0,"Legal Drafting, Wireframing, Public Speaking","Justice, Public Speaking",Lawyer
+78.98,PCB,0,98,0,"First Aid, Clinical Diagnostics","Medicine, AI, Healthcare",Doctor (MBBS)
+96.42,PCM,52,0,0,"Excel, Leadership","Startups, Corporate Finance",Business Administrator (MBA)
+91.04,Arts,0,0,0,"Communication, Active Listening, Conflict Resolution","Mental Health, Politics, Counseling",Psychologist
+87.47,Commerce,38,0,88,"Excel, Financial Modeling, GST Compliance","Corporate Law, Illustration, Taxation",Chartered Accountant (CA)
+86.14,PCM,87,0,0,"R Programming, Machine Learning, Financial Modeling","Data Analysis, Problem Solving, Human Behavior, Mathematics",Data Scientist
+92.39,PCM,41,0,0,"Analytical Thinking, Decision Making","Mental Health, Public Policy, Governance",Civil Service (IAS/IPS)
+70.11,PCB,0,89,0,"Medical Research, First Aid, Clinical Diagnostics","Medicine, Human Anatomy",Doctor (MBBS)
+65.08,Arts,0,0,0,"Active Listening, Conflict Resolution","Mental Health, Human Behavior",Psychologist
+75.11,PCM,97,0,0,"Python, Machine Learning","Problem Solving, AI, Public Speaking",Data Scientist
+71.16,PCB,0,81,0,"Microbiology, PCR","Philosophy, Microbiology, Biotechnology, Genetics",Biotechnologist
+93.71,PCM,11,0,0,"Figma, Photoshop, Illustrator","Biotechnology, Visual Communication, Photography",Graphic/UI-UX Designer
+96.83,Arts,0,0,0,"Behavioral Analysis, Conflict Resolution","Psychology, Diseases, Philosophy",Psychologist
+76.4,Commerce,46,0,58,"Debating, Negotiation, Critical Thinking, Conflict Resolution","Law, Public Speaking",Lawyer
+94.7,PCB,0,75,0,"Bioinformatics, PCR","Microbiology, Genetics",Biotechnologist
+94.15,Commerce,0,0,92,"GST Compliance, Bookkeeping, Financial Modeling","Corporate Law, Justice, Accounting",Chartered Accountant (CA)
+81.87,Arts,0,0,0,"Public Speaking, Report Writing, Decision Making","Social Service, History, Finance",Civil Service (IAS/IPS)
+94.7,Commerce,0,0,69,"Critical Thinking, Public Speaking","Public Policy, Constitution, Politics, Law",Lawyer
+93.96,PCM,97,0,0,"C++, Java","Gaming, Coding",Software Engineer
+81.53,PCM,39,0,0,"Excel, Project Management, Strategic Planning","Entrepreneurship, Management",Business Administrator (MBA)
+75.37,Arts,0,0,0,"Communication, Active Listening, Conflict Resolution","Mental Health, Psychology, Civics",Psychologist
+88.4,Commerce,15,0,10,"Leadership, Public Speaking, Surgical Knots, Decision Making","Problem Solving, Public Policy, Social Service, Current Affairs",Civil Service (IAS/IPS)
+81.09,Arts,0,0,0,"Behavioral Analysis, Active Listening, Conflict Resolution","Mental Health, Human Behavior, Counseling",Lawyer
+76.62,PCM,86,0,0,"Algorithms, C++, Database Management (SQL)","Philosophy, Software Development, Technology",Software Engineer
+71.22,Commerce,24,0,90,"Legal Drafting, Debating, Negotiation, Web Development","Medicine, Debating, Law",Lawyer
+83.11,Arts,0,0,0,"Leadership, Analytical Thinking, Financial Modeling, Public Speaking","Social Service, Governance, Current Affairs",Civil Service (IAS/IPS)
+90.66,PCM,100,0,0,"Python, Machine Learning, Statistics","Data Analysis, Technology",Data Scientist
+91.02,Commerce,0,0,46,"Leadership, Negotiation, Strategic Planning","Arts, Startups, Entrepreneurship, Marketing",Business Administrator (MBA)
+80.95,Arts,0,0,0,"Legal Drafting, Negotiation, Critical Thinking","Politics, Human Behavior, Law, Public Speaking",Graphic/UI-UX Designer
+89.04,Arts,0,0,0,"Sketching, Bookkeeping, Illustrator","Arts, Visual Communication, Photography",Graphic/UI-UX Designer
+87.08,PCM,22,0,0,"Leadership, Marketing","Auditing, Management, Marketing",Business Administrator (MBA)
+70.56,PCB,0,84,0,"Microbiology, Machine Learning, Lab Techniques","Genetics, Biotechnology, Lab Experiments",Biotechnologist
+72.61,PCB,0,76,0,"UI/UX Design, Microbiology, Gene Sequencing, PCR","Biology, Genetics",Biotechnologist
+75.2,Arts,0,0,0,"Leadership, Analytical Thinking, C++, Public Speaking","Corporate Law, History, Current Affairs",Civil Service (IAS/IPS)
+97.33,PCM,98,0,0,"Data Visualization, Medical Research, SQL","AI, Technology",Data Scientist
+95.62,Commerce,0,0,88,"Bookkeeping, Tax Auditing, Financial Modeling","Auditing, Entrepreneurship, Taxation",Chartered Accountant (CA)
+90.63,PCB,0,88,0,"Patient Care, Tally, First Aid, Surgical Knots","Helping People, Diseases",Doctor (MBBS)
+81.57,Arts,0,0,0,"Communication, Empathy, Conflict Resolution","Psychology, Helping People, Social Work",Psychologist
+79.54,PCM,35,0,0,"Leadership, Communication, Presentation","Constitution, Corporate Finance, Marketing, Business",Business Administrator (MBA)
+81.0,PCM,84,0,0,"Python, Web Development, Marketing","Gaming, Visual Communication, Technology",Software Engineer
+83.69,Arts,0,0,0,"Legal Drafting, Figma, Critical Thinking","Politics, Entrepreneurship, Justice",Lawyer
+56.78,Arts,0,0,0,"Empathy, Active Listening, Conflict Resolution","Human Behavior, Counseling",Psychologist
+75.27,PCB,0,96,0,"Medical Research, Statistics, Surgical Knots, First Aid","Helping People, Diseases",Doctor (MBBS)
+84.86,PCM,86,0,0,"R Programming, Communication, Machine Learning, Statistics","Problem Solving, Statistics",Data Scientist
+82.08,Arts,0,0,0,"Behavioral Analysis, Active Listening, Python","Mental Health, Human Behavior, Finance",Psychologist
+93.86,Arts,0,0,0,"Communication, Empathy, PCR","Mental Health, Startups, Psychology, Counseling",Psychologist
+64.95,Arts,0,0,0,"Leadership, Empathy, Behavioral Analysis, Conflict Resolution","Psychology, Human Behavior, Coding, Counseling",Psychologist
+84.7,PCM,24,0,0,"Sketching, Illustrator","Creativity, Arts, Visual Communication",Graphic/UI-UX Designer
+78.92,PCB,0,78,0,"Gene Sequencing, Lab Techniques, PCR","Biology, Lab Experiments, Scientific Research",Biotechnologist
+69.17,Commerce,0,0,59,"Bioinformatics, Marketing, Strategic Planning","Startups, Corporate Finance, Taxation",Business Administrator (MBA)
+89.28,PCM,87,0,0,"Algorithms, C++","Gaming, Stock Market, Coding, Technology",Software Engineer
+85.21,PCB,0,82,0,"First Aid, Clinical Diagnostics","Philosophy, Helping People, Human Anatomy",Doctor (MBBS)
+84.79,PCM,71,0,0,"Leadership, Presentation, Project Management","Startups, Business",Business Administrator (MBA)
+90.9,Commerce,39,0,45,"Leadership, Public Speaking, Marketing, Strategic Planning","AI, Corporate Finance, Business",Business Administrator (MBA)
+93.09,Commerce,74,0,81,"Tax Auditing, Bioinformatics, Tally","Auditing, Management, Taxation",Chartered Accountant (CA)
+54.17,PCM,12,0,0,"Sketching, Project Management, Photoshop, Illustrator","Creativity, Current Affairs, Photography",Graphic/UI-UX Designer
+87.35,PCB,0,74,0,"Gene Sequencing, Active Listening, Lab Techniques, PCR","Accounting, Lab Experiments, Genetics",Biotechnologist
+81.64,PCM,90,0,0,"Algorithms, C++, Financial Modeling","Data Analysis, Gadgets, Coding",Software Engineer
+88.66,PCM,29,0,0,"Analytical Thinking, Decision Making","Microbiology, Public Policy, Social Service",Civil Service (IAS/IPS)
+60.32,Arts,0,0,0,"Microbiology, Debating, Negotiation, Public Speaking","Debating, Taxation, Public Speaking",Lawyer
+78.03,PCB,0,80,0,"Patient Care, Medical Research","Psychology, Biology, Diseases, Human Anatomy",Doctor (MBBS)
+82.43,PCM,34,0,0,"Project Management, Marketing, Decision Making","Startups, Genetics, Business",Business Administrator (MBA)
+67.3,PCM,87,0,0,"Algorithms, Java","Gaming, Design, Gadgets",Software Engineer
+85.5,PCB,0,70,0,"Microbiology, Bioinformatics, Debating","Microbiology, Genetics",Biotechnologist
+88.37,PCB,0,88,0,"Medical Research, Surgical Knots","Politics, Diseases, Human Anatomy",Doctor (MBBS)
+91.41,Arts,0,0,0,"Legal Drafting, Debating, Public Speaking","Politics, Justice, Public Speaking",Lawyer
+78.85,PCM,76,0,0,"C++, Web Development, Java","Software Development, Coding",Software Engineer
+79.15,PCB,0,83,0,"Gene Sequencing, Bioinformatics, PCR","Software Development, Lab Experiments, Biotechnology, Genetics",Biotechnologist
+90.96,PCM,97,0,0,"Python, Machine Learning, Database Management (SQL)","Problem Solving, AI, Statistics",Data Scientist
+73.13,Commerce,0,0,100,"Machine Learning, Tax Auditing, Tally","Corporate Law, Accounting, Stock Market, Biotechnology",Chartered Accountant (CA)
